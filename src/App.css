@@ -1,0 +1,253 @@
+
+/* Admittedly there are things that I do not really use, but I am scared to delete */
+
+/* Global Layout */
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background-color: #e7ecef;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Sticky Footer Layout */
+
+.app-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Header Styling */
+
+header {
+  background-color: #274c77;
+  color: white;
+  text-align: center;
+  padding-top: 10px;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+.menu {
+  list-style: none;
+  display: inline-flex;
+  gap: 20px;
+}
+
+a:hover {
+  color: yellow;
+}
+
+/* Headings */
+
+h2 {
+  color: #274c77;
+  font-weight: bold;
+  margin-top: 0;
+}
+
+/* Section Styling */
+
+.main-containers {
+  color: black;
+  background-color: white ;
+  padding: 20px;
+  margin: 20px 20px 10px 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+/* Image Styling */
+
+img {
+  border-radius: 10px;
+  margin: 50px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* CodeCraft ID Styling */
+
+#single-change {
+  color: red;
+}
+
+/* Footer */
+
+footer {
+  background-color: #274c77;
+  color: white;
+  text-align: center;
+  padding: 16px 0;
+}
+
+/* Employee Page Layout */
+
+.page-padding {
+  padding: 20px;
+}
+
+.page-title {
+  color: #274c77;
+  margin: 0 0 16px 0;
+  font-size: 44px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+/* Employee Table */
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.data-table th,
+.data-table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #e7ecef;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.data-table thead th {
+  color: #274c77;
+  font-weight: 800;
+}
+
+.data-table tbody tr:hover {
+  background-color: #f6f8fa;
+}
+
+.actions-col {
+  width: 180px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 18px 10px;
+  color: #5b6b7a;
+}
+
+/* Employee Form */
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 16px;
+  margin-top: 10px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 700;
+  color: #274c77;
+}
+
+.input {
+  width: 100%;
+  max-width: 100%;
+  display: block;
+  padding: 10px 10px;
+  border: 1px solid #cfd8e3;
+  border-radius: 10px;
+  outline: none;
+  background: white;
+}
+
+.input:focus {
+  border-color: #274c77;
+  box-shadow: 0 0 0 3px rgba(39, 76, 119, 0.15);
+}
+
+.form-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Buttons */
+
+.btn {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 12px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.btn-primary {
+  background-color: #274c77;
+  color: white;
+}
+
+.btn-secondary {
+  background-color: #e7ecef;
+  color: #274c77;
+}
+
+.btn-danger {
+  background-color: #c0392b;
+  color: white;
+}
+
+.btn-ghost {
+  background: transparent;
+  color: #274c77;
+}
+
+.btn:hover {
+  opacity: 0.92;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+  .page-title {
+    font-size: 34px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .actions-col {
+    width: auto;
+  }
+
+  img {
+    margin: 20px;
+  }
+}
+
+.page-full {
+  width: 100%;
+}
